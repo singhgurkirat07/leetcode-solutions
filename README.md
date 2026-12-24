@@ -87,6 +87,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0380-insert-delete-getrandom-o1](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -357,4 +358,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

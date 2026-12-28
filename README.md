@@ -52,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3875-construct-uniform-parity-array-i](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/3886-sum-of-sortable-integers) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -305,6 +306,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0238-product-of-array-except-self](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [1140-stone-game-ii](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [1872-stone-game-viii](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/1872-stone-game-viii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Zero-Sum Game
 |  |
 | ------- |

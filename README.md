@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [0048-rotate-image](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0053-maximum-subarray](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0088-merge-sorted-array](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0088-merge-sorted-array) |
@@ -106,6 +107,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0319-bulb-switcher) |
@@ -428,4 +430,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0278-first-bad-version) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/singhgurkirat07/leetcode-solutions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
